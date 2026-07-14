@@ -212,7 +212,7 @@ Object.assign(store, {
     const pres = loadPresentation();
 
     let candidates = teams;
-    candidates = candidates.filter(t => ![5, 8, 12].includes(t.id));
+    candidates = candidates.filter(t => ![ 'dolphins' ].includes(t.id));
     if (teams.length > 1 && pres.wheel.lastWinnerId) {
       const filtered = teams.filter((t) => t.id !== pres.wheel.lastWinnerId);
       if (filtered.length > 0) candidates = filtered;
