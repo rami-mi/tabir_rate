@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Адмін-панель — Рейтинг команд</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="admin-wrap">
+    <div class="admin-header">
+      <h1>⚙️ Адмін-панель</h1>
+      <p>Натискайте кнопки, щоб додати або відняти бали. Табло на проекторі оновиться миттєво.</p>
+      <div class="admin-actions">
+        <button class="btn-secondary" id="demo-btn">Демо-дані</button>
+        <button class="btn-secondary" id="reset-btn">Скинути все до 0</button>
+        <button class="btn-secondary" id="export-btn">⬇️ Експортувати дані</button>
+        <button class="btn-secondary" id="import-btn">⬆️ Імпортувати дані</button>
+        <input type="file" id="import-file-input" accept="application/json" style="display:none">
+      </div>
+    </div>
+
+    <!-- ================= КЕРУВАННЯ ПРЕЗЕНТАЦІЄЮ ================= -->
+    <div class="pres-panel">
+      <h2>Екран проектора</h2>
+      <div class="pres-scene-btns" id="pres-scene-btns"></div>
+
+      <div class="pres-sub">
+        <div class="pres-row" data-scene="wheel">
+          <strong>🎯 Колесо фортуни</strong>
+          <button class="pres-btn" id="pres-wheel-spin">Крутити колесо</button>
+          <span class="pres-status" id="pres-wheel-status"></span>
+        </div>
+
+        <div class="pres-row" data-scene="timer">
+          <strong>⏱ Таймер</strong>
+          <label>хв <input type="number" id="timer-min" min="0" value="5"></label>
+          <label>сек <input type="number" id="timer-sec" min="0" max="59" value="0"></label>
+          <button class="pres-btn" id="timer-start">Старт</button>
+          <button class="pres-btn secondary" id="timer-pause">Пауза</button>
+          <button class="pres-btn secondary" id="timer-resume">Продовжити</button>
+          <button class="pres-btn secondary" id="timer-reset">Скинути</button>
+        </div>
+
+        <div class="pres-row" data-scene="awards">
+          <strong>🏆 Нагородження</strong>
+          <select id="award-team-select"></select>
+          <button class="pres-btn" id="award-show-btn">Показати нагородження</button>
+        </div>
+
+        <div class="pres-row" data-scene="announcements" style="align-items:flex-start;">
+          <strong>📣 Оголошення</strong>
+          <textarea id="announce-input" placeholder="Текст оголошення для екрана..."></textarea>
+          <button class="pres-btn" id="announce-show-btn">Показати оголошення</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= КОЛЕСО ШАНСІВ ================= -->
+    <div class="pres-panel" data-scene="chance">
+      <h2>🎲 Колесо шансів</h2>
+
+      <div class="chance-add-row">
+        <input type="text" id="chance-name-input" placeholder="Ім'я учасника">
+        <input type="number" id="chance-points-input" placeholder="Бали" min="0" value="10">
+        <button class="pres-btn" id="chance-add-btn">➕ Додати учасника</button>
+      </div>
+
+      <div class="chance-list" id="chance-list"></div>
+
+      <div class="pres-row" style="margin-top:14px;">
+        <button class="pres-btn" id="chance-spin-btn-admin">🎲 Крутити колесо</button>
+        <button class="pres-btn secondary" id="chance-reset-btn">🔄 Скинути список</button>
+        <button class="pres-btn secondary" id="chance-clear-history-btn">🧹 Очистити історію переможців</button>
+        <label style="display:flex;align-items:center;gap:6px;">
+          <input type="checkbox" id="chance-exclude-toggle" checked>
+          Не дозволяти випадати останньому переможцю повторно
+        </label>
+      </div>
+      <div class="pres-status" id="chance-status"></div>
+
+      <div class="chance-history">
+        <h3>Історія переможців</h3>
+        <ol id="chance-history-list"></ol>
+      </div>
+    </div>
+
+    <div id="admin-list"></div>
+  </div>
+  <script type="module" src="admin.js"></script>
+</body>
+</html>

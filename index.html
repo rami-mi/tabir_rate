@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Рейтинг команд — Табір</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= СЦЕНА: РЕЙТИНГ ================= -->
+  <section class="scene" id="scene-rating">
+    <header class="header">
+      <div class="stars"></div>
+      <div class="header-inner">
+        <div class="eyebrow-row">
+          <span class="line"></span>
+          <span class="fire">🔥</span>
+          <span class="line"></span>
+        </div>
+        <h1 class="camp-title">РЕЙТИНГ <span class="accent">КОМАНД</span></h1>
+        <div class="eyebrow-row">
+          <span class="line"></span>
+          <span class="fire">🏕️</span>
+          <span class="line"></span>
+        </div>
+      </div>
+    </header>
+
+    <main class="stage">
+      <div class="podium-region">
+        <div class="legend">
+          <div class="legend-item"><span class="legend-dot" data-cat="discipline"></span> Дисципліна</div>
+          <div class="legend-item"><span class="legend-dot" data-cat="activity"></span> Активність</div>
+          <div class="legend-item"><span class="legend-dot" data-cat="bible"></span> Біблійка</div>
+          <div class="legend-item"><span class="legend-dot" data-cat="teamwork"></span> Командність</div>
+        </div>
+
+        <div class="podium" id="podium"></div>
+      </div>
+
+      <div class="list" id="list"></div>
+
+      <div class="footer-note">🌲 🌲 Разом до перемоги! 🌲 🌲</div>
+    </main>
+  </section>
+
+  <!-- ================= СЦЕНА: КОЛЕСО ФОРТУНИ ================= -->
+  <section class="scene" id="scene-wheel">
+    <div class="scene-inner wheel-scene">
+      <h1 class="scene-title">КОЛЕСО <span class="accent">ФОРТУНИ</span></h1>
+      <div class="wheel-area">
+        <div class="wheel-pointer">▼</div>
+        <svg id="wheel-svg" class="wheel-svg" viewBox="-110 -110 220 220"></svg>
+        <div class="wheel-hub">🔥</div>
+      </div>
+      <div class="wheel-winner" id="wheel-winner"></div>
+      <button class="big-btn" id="wheel-spin-btn">🎯 Крутити колесо</button>
+    </div>
+  </section>
+
+  <!-- ================= СЦЕНА: КОЛЕСО ШАНСІВ ================= -->
+  <section class="scene" id="scene-chance">
+    <div class="scene-inner wheel_chance-scene">
+      <h1 class="scene-title">КОЛЕСО <span class="accent">ШАНСІВ</span></h1>
+      <div class="wheel-area">
+        <div class="wheel-pointer">▼</div>
+        <svg id="chance-wheel-svg" class="wheel-svg" viewBox="-110 -110 220 220"></svg>
+        <div class="wheel-hub">🎲</div>
+      </div>
+      <div class="wheel-winner" id="chance-winner"></div>
+      <button class="big-btn" id="chance-spin-btn">🎯 Крутити колесо</button>
+    </div>
+  </section>
+
+  <!-- ================= СЦЕНА: ТАЙМЕР ================= -->
+  <section class="scene" id="scene-timer">
+    <div class="scene-inner timer-scene">
+      <h1 class="scene-title" id="timer-label">ЧАС ПІШОВ</h1>
+      <div class="timer-display" id="timer-display">05:00</div>
+      <div class="timer-ring-wrap">
+        <svg viewBox="0 0 220 220" class="timer-ring">
+          <circle cx="110" cy="110" r="100" class="timer-ring-bg"/>
+          <circle cx="110" cy="110" r="100" class="timer-ring-fg" id="timer-ring-fg"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= СЦЕНА: НАГОРОДЖЕННЯ ================= -->
+  <section class="scene" id="scene-awards">
+    <div class="scene-inner awards-scene">
+      <div class="confetti" id="awards-confetti"></div>
+      <div class="award-eyebrow">🏆 НАГОРОДЖЕННЯ 🏆</div>
+      <div class="award-icon" id="award-icon">🏅</div>
+      <div class="award-name" id="award-name">—</div>
+      <div class="award-score" id="award-score"></div>
+    </div>
+  </section>
+
+  <!-- ================= СЦЕНА: ОГОЛОШЕННЯ ================= -->
+  <section class="scene" id="scene-announcements">
+    <div class="scene-inner announce-scene">
+      <div class="announce-eyebrow">📣 ОГОЛОШЕННЯ</div>
+      <div class="announce-text" id="announce-text">—</div>
+    </div>
+  </section>
+
+  <!-- ================= СЦЕНА: ЧОРНИЙ ЕКРАН ================= -->
+  <section class="scene" id="scene-black">
+    <div class="black-hint">⏸</div>
+  </section>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

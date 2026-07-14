@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "exportedAt": "2026-07-14T16:36:14.707Z",
+  "teams": [
+    {
+      "id": "eagles",
+      "name": "1",
+      "icon": "",
+      "scores": {
+        "discipline": 40,
+        "activity": 1,
+        "bible": 20,
+        "teamwork": 10
+      }
+    },
+    {
+      "id": "lions",
+      "name": "2",
+      "icon": "",
+      "scores": {
+        "discipline": 0,
+        "activity": 0,
+        "bible": 0,
+        "teamwork": 0
+      }
+    },
+    {
+      "id": "wolves",
+      "name": "3",
+      "icon": "",
+      "scores": {
+        "discipline": 0,
+        "activity": 0,
+        "bible": 0,
+        "teamwork": 0
+      }
+    },
+    {
+      "id": "foxes",
+      "name": "4",
+      "icon": "",
+      "scores": {
+        "discipline": 0,
+        "activity": 0,
+        "bible": 0,
+        "teamwork": 0
+      }
+    },
+    {
+      "id": "bears",
+      "name": "5",
+      "icon": "",
+      "scores": {
+        "discipline": 0,
+        "activity": 0,
+        "bible": 0,
+        "teamwork": 0
+      }
+    },
+    {
+      "id": "falcons",
+      "name": "6",
+      "icon": "",
+      "scores": {
+        "discipline": 0,
+        "activity": 0,
+        "bible": 0,
+        "teamwork": 0
+      }
+    },
+    {
+      "id": "dolphins",
+      "name": "7",
+      "icon": "",
+      "scores": {
+        "discipline": 0,
+        "activity": 0,
+        "bible": 0,
+        "teamwork": 0
+      }
+    },
+    {
+      "id": "owls",
+      "name": "8",
+      "icon": "",
+      "scores": {
+        "discipline": 0,
+        "activity": 0,
+        "bible": 0,
+        "teamwork": 0
+      }
+    }
+  ],
+  "presentation": {
+    "scene": "rating",
+    "wheel": {
+      "lastWinnerId": "eagles",
+      "currentRotation": 2144.2398597679526,
+      "spin": {
+        "rotation": 2144.2398597679526,
+        "winnerId": "eagles",
+        "ts": 1783885461016
+      }
+    },
+    "timer": {
+      "durationSec": 300,
+      "endTime": null,
+      "running": false,
+      "remainingSec": 300
+    },
+    "awards": {
+      "teamId": null,
+      "ts": null
+    },
+    "announcement": {
+      "text": "",
+      "ts": null
+    }
+  },
+  "chance": {
+    "participants": [],
+    "lastWinnerId": null,
+    "currentRotation": 0,
+    "spin": null,
+    "excludeLastWinner": true,
+    "history": []
+  }
+}

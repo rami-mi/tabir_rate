@@ -1,0 +1,40 @@
+/* ============ ADMIN PANEL ============ */
+.admin-wrap{ max-width:980px; margin:0 auto; padding:30px 20px 60px; }
+.admin-header{ text-align:center; margin-bottom:26px; }
+.admin-header h1{
+  font-family:var(--font-display); letter-spacing:3px; font-size:34px; margin:0 0 6px;
+}
+.admin-header p{ color:var(--muted); margin:0; }
+.admin-actions{ display:flex; gap:10px; justify-content:center; margin-top:16px; }
+.btn-secondary{
+  background:transparent; border:1px solid var(--border); color:var(--muted);
+  padding:8px 16px; border-radius:8px; cursor:pointer; font-size:13px;
+}
+.btn-secondary:hover{ border-color:var(--gold); color:var(--gold-2); }
+
+.admin-card{
+  background:var(--panel); border:1px solid var(--border); border-radius:var(--radius);
+  padding:20px 24px; margin-bottom:16px;
+}
+.admin-card-head{
+  display:flex; align-items:center; justify-content:space-between; margin-bottom:14px;
+}
+.admin-team-name{ display:flex; align-items:center; gap:10px; font-weight:800; font-size:20px; letter-spacing:.5px; text-transform:uppercase; }
+.admin-total{ font-family:var(--font-display); font-size:30px; color:var(--gold-2); }
+.admin-cats{ display:grid; grid-template-columns:repeat(auto-fit, minmax(210px,1fr)); gap:12px; }
+.admin-cat{
+  border:1px solid var(--border); border-radius:10px; padding:10px 12px;
+  background:rgba(255,255,255,.02);
+}
+.admin-cat-head{ display:flex; align-items:center; justify-content:space-between; margin-bottom:8px; }
+.admin-cat-label{ display:flex; align-items:center; gap:8px; font-size:13px; font-weight:700; letter-spacing:.5px; text-transform:uppercase; }
+.admin-cat-dot{ width:10px; height:10px; border-radius:50%; }
+.admin-cat-score{ font-weight:800; font-size:16px; }
+.admin-btn-row{ display:flex; gap:6px; }
+.admin-btn{
+  flex:1; border:none; border-radius:6px; padding:7px 0; font-weight:800; font-size:13px;
+  cursor:pointer; color:#0c1120; transition:transform .1s;
+}
+.admin-btn:active{ transform:scale(.92); }
+.admin-btn.plus{ background:#7fe3a0; }
+.admin-btn.minus{ background:#f0a3a3; }
