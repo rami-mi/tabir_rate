@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-07-14T16:36:14.707Z",
+  "exportedAt": "2026-07-17T07:49:34.582Z",
   "teams": [
     {
       "id": "eagles",
@@ -92,14 +92,14 @@
     }
   ],
   "presentation": {
-    "scene": "rating",
+    "scene": "chance",
     "wheel": {
-      "lastWinnerId": "eagles",
-      "currentRotation": 2144.2398597679526,
+      "lastWinnerId": "dolphins",
+      "currentRotation": 6186.557895280268,
       "spin": {
-        "rotation": 2144.2398597679526,
-        "winnerId": "eagles",
-        "ts": 1783885461016
+        "rotation": 6186.557895280268,
+        "winnerId": "dolphins",
+        "ts": 1784206737346
       }
     },
     "timer": {
@@ -118,7 +118,53 @@
     }
   },
   "chance": {
-    "participants": [],
+    "participants": [
+      {
+        "id": "chance_mromzcnertndd",
+        "name": "ілддлпвоапдло",
+        "points": 460
+      },
+      {
+        "id": "chance_mromzf10zww05",
+        "name": "івапвппвапв",
+        "points": 10
+      },
+      {
+        "id": "chance_mromzh3i2etyx",
+        "name": "пвдпоовдлоап",
+        "points": 10
+      },
+      {
+        "id": "chance_mromzjgsdn12e",
+        "name": "вапбьтвпттдплво",
+        "points": 10
+      },
+      {
+        "id": "chance_mromzlzt4oxz5",
+        "name": "івбаллплвлопвап",
+        "points": 10
+      },
+      {
+        "id": "chance_mromzq5lxttn6",
+        "name": "ділаплорідлопаролврп",
+        "points": 10
+      },
+      {
+        "id": "chance_mromzt0hsqne4",
+        "name": "іваблпдлівоадплолвдопа",
+        "points": 10
+      },
+      {
+        "id": "chance_mromzvmc36iqx",
+        "name": "іваопіолпаловрілп",
+        "points": 10
+      },
+      {
+        "id": "chance_mromzxqcl39b6",
+        "name": "півопловріаолп",
+        "points": 10
+      }
+    ],
     "lastWinnerId": null,
     "currentRotation": 0,
     "spin": null,

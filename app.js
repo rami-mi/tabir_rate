@@ -180,7 +180,7 @@ function ensureWheelBuilt() {
     wheelSvg.appendChild(path);
 
     const midA = startA + sliceAngle / 2;
-    const [lx, ly] = polar(0, 0, R * 0.66, midA);
+    const [lx, ly] = polar(0, 0, R * 0.58, midA);
     const label = document.createElementNS('http://www.w3.org/2000/svg', 'text');
     label.setAttribute('x', lx);
     label.setAttribute('y', ly);
@@ -275,9 +275,39 @@ function ensureChanceWheelBuilt(chance) {
     const midA = startA + size / 2;
     const [lx, ly] = polar(0, 0, R * 0.66, midA);
     const label = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+    const arcLength = (Math.PI * (R * 0.66) * size) / 180;
+
+    let fontSize = 11;
+
+    if (arcLength < 70) fontSize = 10;
+    if (arcLength < 55) fontSize = 9;
+    if (arcLength < 45) fontSize = 8;
+    if (arcLength < 35) fontSize = 7;
+    if (arcLength < 25) fontSize = 6;
+
+    label.setAttribute('font-size', fontSize);
+    let text = `${p.name} (${p.points})`;
+
+    const maxChars = Math.floor(arcLength / (fontSize * 0.55));
+
+    if (text.length > maxChars) {
+        text = text.substring(0, Math.max(2, maxChars - 1)) + '…';
+    }
+
+    label.textContent = text;
     label.setAttribute('x', lx);
     label.setAttribute('y', ly);
-    label.setAttribute('transform', `rotate(${midA}, ${lx}, ${ly})`);
+    let textRotation = midA + 90;
+
+    // щоб текст зліва не був догори ногами
+    if (textRotation > 180 && textRotation < 360) {
+      textRotation += 180;
+    }
+
+    label.setAttribute(
+      'transform',
+      `rotate(${textRotation}, ${lx}, ${ly})`
+    );
     label.setAttribute('text-anchor', 'middle');
     label.setAttribute('font-size', n > 8 ? '9' : '11');
     label.setAttribute('font-weight', '800');
